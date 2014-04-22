@@ -57,3 +57,18 @@ We can put in a few example proofs here of the sort we'd like Edsger to be able 
   === < (3.10) with p,q := q,p >
     q -=== p
 ```
+
+## 3.17
+```
+    ((p -=== q) -=== r) === (p -=== (q -=== r))
+```
+
+## 3.18
+```
+    ((p -=== q) === r) === (p -=== (q === r))
+```
+
+## 3.19
+```
+    p -=== q === r === p === q -===r
+```
